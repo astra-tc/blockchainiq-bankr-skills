@@ -1,0 +1,20 @@
+{
+  "name": "blockchainiq-bankr-skills",
+  "version": "1.0.0",
+  "description": "Three Bankr skills for Blockchain IQ's x402 pay-per-call crypto data API: market brief, event risk, and a pre-trade risk gate (USDC on Base)",
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "example": "node blockchainiq-pretrade-gate/scripts/pretrade.mjs --days 3"
+  },
+  "author": "Astra Trading Co",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "@x402/evm": "2.33.0",
+    "@x402/fetch": "2.33.0",
+    "viem": "2.58.8"
+  },
+  "devDependencies": { "yaml": "^2.8.0" },
+  "engines": { "node": ">=20" },
+  "repository": { "type": "git", "url": "https://github.com/astra-tc/blockchainiq-bankr-skills" }
+}

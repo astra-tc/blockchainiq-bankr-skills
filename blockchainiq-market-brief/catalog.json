@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "slug": "blockchainiq-market-brief",
+  "provider": "Astra Trading Co",
+  "providerUrl": "https://github.com/astra-tc/blockchainiq-bankr-skills",
+  "demo": { "title": "blockchainiq-market-brief", "language": "bash", "code": "node scripts/brief.mjs" },
+  "setup": ["Set BANKR_API_KEY to a read-write key with the Wallet API enabled, or X402_PRIVATE_KEY to a Base key holding a few cents of USDC", "Each call is paid in USDC on Base through x402; no other account is needed"],
+  "install": {
+    "type": "bankr",
+    "repoPath": "blockchainiq-market-brief",
+    "command": "install the blockchainiq-market-brief skill from https://github.com/astra-tc/blockchainiq-bankr-skills/tree/main/blockchainiq-market-brief"
+  }
+}

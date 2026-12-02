@@ -1,0 +1,30 @@
+{
+  "verdict": "caution",
+  "reasons": [
+    "top-importance event within 72h: US jobs report (2026-12-04)",
+    "Blockchain IQ flag: 1 high-importance event in the next 48h: US jobs report (2026-12-04 08:30 ET)"
+  ],
+  "nextTopEvent": {
+    "title": "US jobs report",
+    "date": "2026-12-04",
+    "timeET": "08:30",
+    "source": "https://fred.stlouisfed.org/releases/calendar?rid=50"
+  },
+  "asOf": "2026-12-02T09:12:40.404Z",
+  "disclaimer": "Market data and analysis, not investment advice.",
+  "settlements": [
+    {
+      "success": true,
+      "payer": "0x1A7Dc2677391D49FB3001AD5a1aa89A573c9b865",
+      "transaction": "0x23dd0ef54078a4e24dba02c54f72efb80f9b9dc32989000cf2703891e3381fe8",
+      "network": "eip155:8453"
+    },
+    {
+      "success": true,
+      "payer": "0x1A7Dc2677391D49FB3001AD5a1aa89A573c9b865",
+      "transaction": "0xa1ac0b24af37b9adbc2a57c4af3f0d5784e67cce34df288830c5a2ca8d2abf84",
+      "network": "eip155:8453"
+    }
+  ],
+  "costUsd": 0.06
+}

@@ -1,0 +1,66 @@
+{
+  "data": {
+    "asOf": "2026-12-02T09:12:43.231Z",
+    "coins": [
+      {
+        "coinId": "bitcoin",
+        "symbol": "btc",
+        "price": 59990.540678082296,
+        "change24h": -1.351446587425209,
+        "change7d": -0.776769593093829,
+        "change30d": -21.826612949400115,
+        "marketCapRank": 1,
+        "priceSource": "biq"
+      },
+      {
+        "coinId": "ethereum",
+        "symbol": "eth",
+        "price": 1678.0873568240863,
+        "change24h": -1.2761133567425476,
+        "change7d": -0.8043471738655938,
+        "change30d": -25.454301105097123,
+        "marketCapRank": 2,
+        "priceSource": "biq"
+      },
+      {
+        "coinId": "solana",
+        "symbol": "sol",
+        "price": 72.77127285126544,
+        "change24h": -0.686341418054981,
+        "change7d": 3.3301516834506106,
+        "change30d": -20.22284346132297,
+        "marketCapRank": 7,
+        "priceSource": "biq"
+      },
+      {
+        "coinId": "ripple",
+        "symbol": "xrp",
+        "price": 0.9457545009517374,
+        "change24h": -1.0949033937660224,
+        "change7d": 0.656434808358286,
+        "change30d": -23.716537886866508,
+        "marketCapRank": 6,
+        "priceSource": "biq"
+      }
+    ],
+    "events": [
+      {
+        "date": "2026-12-04",
+        "time": "08:30",
+        "title": "US jobs report",
+        "category": "Macro",
+        "importance": 3
+      }
+    ],
+    "flags": [
+      "1 high-importance event in the next 48h: US jobs report (2026-12-04 08:30 ET)"
+    ]
+  },
+  "settlement": {
+    "success": true,
+    "payer": "0x1A7Dc2677391D49FB3001AD5a1aa89A573c9b865",
+    "transaction": "0xc763622b3be1816e049572902779f006a96c82fe18c520e6e6e528b144b976bb",
+    "network": "eip155:8453"
+  },
+  "via": "local-key"
+}
